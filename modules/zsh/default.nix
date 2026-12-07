@@ -24,6 +24,9 @@ in {
 
     # Puppeteer is awkward on Nix
     PUPPETEER_SKIP_DOWNLOAD = 1;
+
+    # https://unsloth.ai/docs/new/studio/sandboxing-in-unsloth
+    UNSLOTH_BWRAP_PATH="/usr/bin/bwrap";
   };
 
   programs.zsh = {
