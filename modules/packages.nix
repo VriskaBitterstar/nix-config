@@ -55,6 +55,7 @@
     teams-for-linux
     vscode
     gh
+    unsloth-desktop
 
     # Screenshots
     grim

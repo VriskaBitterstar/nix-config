@@ -13,7 +13,7 @@
     settings = {
       "org/gnome/settings-daemon/plugins/power" = {
         sleep-inactive-ac-type = "shutdown";
-        sleep-inactive-ac-timeout = 60 * 60 * 2;
+        sleep-inactive-ac-timeout = 60 * 60 * 8;
         power-button-action = "interactive";
       };
 
