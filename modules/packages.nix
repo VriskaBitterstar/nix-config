@@ -47,7 +47,7 @@
     texliveFull
     prismlauncher
 
-    discord
+    # discord
     # discord-ptb
     # vesktop # Discord Alt Client
     fluxer-canary-bin
