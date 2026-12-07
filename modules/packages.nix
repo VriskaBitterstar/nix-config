@@ -53,9 +53,11 @@
     fluxer-canary-bin
     slack
     teams-for-linux
+
     vscode
     gh
     unsloth-desktop
+    bubblewrap
 
     # Screenshots
     grim
