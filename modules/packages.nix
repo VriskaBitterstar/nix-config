@@ -38,6 +38,7 @@
     niv
     comma
     nix-init
+    bubblewrap
     zip
 
     libreoffice-qt
@@ -55,9 +56,11 @@
     teams-for-linux
 
     vscode
-    gh
+
+    # Local LLMs
     unsloth-desktop
-    bubblewrap
+    opencode
+    opencode-desktop
 
     # Screenshots
     grim
