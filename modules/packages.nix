@@ -56,6 +56,7 @@
     teams-for-linux
 
     vscode
+    github-copilot-cli
 
     # Local LLMs
     unsloth-desktop
