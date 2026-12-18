@@ -9,7 +9,7 @@
   # | openssl pkey -pubin -outform der \
   # | openssl dgst -sha256 -binary \
   # | openssl enc -base64
-  digest = "ltQ6aXy3tqpNZKJdnevMD7oR+IsI5rNWbOssFDrl+Ew=";
+  digest = "LthmteW0BvMC+26+NbWvJcHtEyU7R6ZzwZ0/VLMKU10=";
 in {
   networking = {
     hostName = "Rain8owMachine";
